@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+<head>
+    <title>Đề trắc nghiệm 1 bài 6</title>
+</head>
+<body>
+    <h1>BÀI 6</h1>
+    <a href="https://khoahoc.vietjack.com/ket-qua-thi/57384" rel="noopener noreferrer">
+        Thi 1
+    </a>
+</body>
+</html>
